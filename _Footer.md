@@ -10,7 +10,7 @@
 | Nombre completo | Codigo | Correo institucional |
 |-----------------|--------|----------------------|
 | Yeremy Vega Pineda | 20242020233 | yevegap@udistrital.edu.co |
-| Nombre Apellido | 20XXXXXXX | correo2@correo.edu |
+| Stefany Daniela Morales Márquez | 20242020238| sdmoralesm@udistrital.edu.co |
 | Nombre Apellido | 20XXXXXXX | correo3@correo.edu |
 | Nombre Apellido | 20XXXXXXX | correo4@correo.edu |
 | Nombre Apellido | 20XXXXXXX | correo5@correo.edu |
@@ -40,8 +40,9 @@ Cada entrega tiene su propia pagina con descripcion, instrucciones y evidencias.
 # Diagramas UML individuales
 ## Yeremy Vega Pineda:
 <img width="1155" height="847" alt="image" src="https://github.com/user-attachments/assets/284da5d8-b3fe-473d-aac6-13ec145dc839" />
-## XXXX
-<>
+## Stefany Daniela Morales Márquez<
+<img width="473" height="420" alt="Captura de pantalla 2026-02-05 100302" src="https://github.com/user-attachments/assets/a703d69a-4012-4625-b865-f59fc09b54d6" />
+>
 ## XXXX
 <>
 ## XXXX
@@ -52,3 +53,7 @@ Cada entrega tiene su propia pagina con descripcion, instrucciones y evidencias.
 #Diagramas UML parejas
 ## Yeremy Vega Pineda:
 <img width="1405" height="994" alt="image" src="https://github.com/user-attachments/assets/839b337c-3434-458f-9709-ffaa35e8ae5d" />
+## Stefany Daniela Morales Márqeuz: 
+<
+![Diagrama Parejas Stefany](https://github.com/user-attachments/assets/c825bfd7-0c3b-457d-b776-b4a99f2b8013)>
+
