@@ -40,8 +40,9 @@ Cada entrega tiene su propia pagina con descripcion, instrucciones y evidencias.
 # Diagramas UML individuales
 ## Yeremy Vega Pineda:
 <img width="1155" height="847" alt="image" src="https://github.com/user-attachments/assets/284da5d8-b3fe-473d-aac6-13ec145dc839" />
+
 ## Stefany Daniela Morales Márquez:
-<img width="473" height="420" alt="Diagrama Stefany" src="https://github.com/user-attachments/assets/a2149a0a-0864-4e84-bfaa-21c99496f83f" />
+<img width="473" height="420" alt="Diagrama Stefany" src="https://github.com/user-attachments/assets/a2149a0a-0864-4e84-bfaa-21c99496f83f"/>
 ## XXXX
 <>
 ## XXXX
