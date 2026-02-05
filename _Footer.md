@@ -43,12 +43,7 @@ Cada entrega tiene su propia pagina con descripcion, instrucciones y evidencias.
 
 ## Stefany Daniela Morales Márquez:
 <img width="473" height="420" alt="Diagrama Stefany" src="https://github.com/user-attachments/assets/a2149a0a-0864-4e84-bfaa-21c99496f83f"/>
-## XXXX
-<>
-## XXXX
-<>
-##
-<>
+
 
 #Diagramas UML parejas
 ## Yeremy Vega Pineda:
