@@ -9,7 +9,7 @@
 
 | Nombre completo | Codigo | Correo institucional |
 |-----------------|--------|----------------------|
-| Yeremy Vega Pineda | 20XXXXXXX | yevegap@udistrital.edu.co |
+| Yeremy Vega Pineda | 20242020233 | yevegap@udistrital.edu.co |
 | Nombre Apellido | 20XXXXXXX | correo2@correo.edu |
 | Nombre Apellido | 20XXXXXXX | correo3@correo.edu |
 | Nombre Apellido | 20XXXXXXX | correo4@correo.edu |
