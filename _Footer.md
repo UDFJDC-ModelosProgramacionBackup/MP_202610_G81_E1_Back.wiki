@@ -41,8 +41,7 @@ Cada entrega tiene su propia pagina con descripcion, instrucciones y evidencias.
 ## Yeremy Vega Pineda:
 <img width="1155" height="847" alt="image" src="https://github.com/user-attachments/assets/284da5d8-b3fe-473d-aac6-13ec145dc839" />
 ## Stefany Daniela Morales Márquez<
-<img width="473" height="420" alt="Captura de pantalla 2026-02-05 100302" src="https://github.com/user-attachments/assets/a703d69a-4012-4625-b865-f59fc09b54d6" />
->
+<img width="473" height="420" alt="Diagrama Stefany" src="https://github.com/user-attachments/assets/a2149a0a-0864-4e84-bfaa-21c99496f83f" />
 ## XXXX
 <>
 ## XXXX
@@ -54,6 +53,4 @@ Cada entrega tiene su propia pagina con descripcion, instrucciones y evidencias.
 ## Yeremy Vega Pineda:
 <img width="1405" height="994" alt="image" src="https://github.com/user-attachments/assets/839b337c-3434-458f-9709-ffaa35e8ae5d" />
 ## Stefany Daniela Morales Márqeuz: 
-<
-![Diagrama Parejas Stefany](https://github.com/user-attachments/assets/c825bfd7-0c3b-457d-b776-b4a99f2b8013)>
-
+<![Diagrama Parejas Stefany](https://github.com/user-attachments/assets/07cd55b4-408e-4d08-8d8f-8ea4fd50dae1)>
