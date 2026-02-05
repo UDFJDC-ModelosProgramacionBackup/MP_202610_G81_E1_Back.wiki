@@ -1,4 +1,41 @@
-# Primer entegrable: Diagramas UML individuales y en pareja (5x2)
-## Yeremy Vega Pineda 20242020233 yevegap@gmail.com
+# MODELOS DE PROGRAMACION
+
+## Informacion del curso
+**Asignatura:** Modelos de Programacion  
+**Repositorio:** <https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E1_Back>
+---
+
+## Integrantes
+
+| Nombre completo | Codigo | Correo institucional |
+|-----------------|--------|----------------------|
+| Yeremy Vega Pineda | 20XXXXXXX | yevegap@udistrital.edu.co |
+| Nombre Apellido | 20XXXXXXX | correo2@correo.edu |
+| Nombre Apellido | 20XXXXXXX | correo3@correo.edu |
+| Nombre Apellido | 20XXXXXXX | correo4@correo.edu |
+| Nombre Apellido | 20XXXXXXX | correo5@correo.edu |
+
+---
+
+## Contenido
+
+### Guias
+- [Guia de uso de la Wiki](Guia-de-la-Wiki)
+- [Estructura del repositorio](Estructura-del-Repositorio)
+
+### Entregas
+- [Diagramas UML](Diagramas-UML)
+- [Tarea 2](Tarea-2)
+- [Proyecto Final](Proyecto-Final)
+
+---
+
+## Observaciones
+Toda la documentacion del curso se encuentra organizada en la Wiki del repositorio.  
+Cada entrega tiene su propia pagina con descripcion, instrucciones y evidencias.
+
+
+
+# Diagramas UML individuales
+## Yeremy Vega Pineda:
 <img width="1155" height="847" alt="image" src="https://github.com/user-attachments/assets/284da5d8-b3fe-473d-aac6-13ec145dc839" />
-<img width="1405" height="994" alt="image" src="https://github.com/user-attachments/assets/839b337c-3434-458f-9709-ffaa35e8ae5d" />
