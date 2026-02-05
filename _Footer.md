@@ -24,7 +24,7 @@
 - [Estructura del repositorio](Estructura-del-Repositorio)
 
 ### Entregas
-- [Diagramas UML](Diagramas-UML)
+- [Diagramas UML individuales](Diagramas-UML-individuales)
 - [Tarea 2](Tarea-2)
 - [Proyecto Final](Proyecto-Final)
 
