@@ -26,7 +26,7 @@
 
 ### Entregas
 - [Diagramas UML individuales](Diagramas-UML-individuales)
-- [Tarea 2](Tarea-2)
+- [Diagramas UML parejas](Diagramas-UML-parejas)
 - [Proyecto Final](Proyecto-Final)
 
 ---
