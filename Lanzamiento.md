@@ -1,3 +1,19 @@
+## Nombre del equipo: 
+
+---
+
+## Integrantes del grupo
+
+| Nombre completo | Codigo | Correo institucional |
+|-----------------|--------|----------------------|
+| Yeremy Vega Pineda | 20242020233 | yevegap@udistrital.edu.co |
+| Stefany Daniela Morales Marquez | 20242020238 | sdmoralesm@udistrital.edu.co |
+| Nombre Apellido | 20XXXXXXX | correo3@correo.edu |
+| Nombre Apellido | 20XXXXXXX | correo4@correo.edu |
+| Nombre Apellido | 20XXXXXXX | correo5@correo.edu |
+
+---
+
 ## Reglas de funcionamiento del equipo
 
 1. Todos los integrantes del equipo deben participar activamente en las actividades y entregables asignados.
