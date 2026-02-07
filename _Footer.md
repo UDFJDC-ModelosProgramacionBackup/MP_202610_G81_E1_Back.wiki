@@ -1,55 +1,71 @@
 # MODELOS DE PROGRAMACION
 
-## Informacion del curso
-**Asignatura:** Modelos de Programacion 020-81
-**Repositorio:** <https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E1_Back>
+> Wiki oficial del curso **Modelos de Programacion (020-81)**  
+> Universidad Distrital Francisco Jose de Caldas
+
 ---
 
-## Integrantes
+## Informacion del curso
+
+- **Asignatura:** Modelos de Programacion (020-81)
+- **Repositorio:**  
+  https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E1_Back
+
+---
+
+## Integrantes del grupo
 
 | Nombre completo | Codigo | Correo institucional |
 |-----------------|--------|----------------------|
 | Yeremy Vega Pineda | 20242020233 | yevegap@udistrital.edu.co |
-| Stefany Daniela Morales Márquez | 20242020238| sdmoralesm@udistrital.edu.co |
+| Stefany Daniela Morales Marquez | 20242020238 | sdmoralesm@udistrital.edu.co |
 | Nombre Apellido | 20XXXXXXX | correo3@correo.edu |
 | Nombre Apellido | 20XXXXXXX | correo4@correo.edu |
 | Nombre Apellido | 20XXXXXXX | correo5@correo.edu |
 
 ---
 
-## Contenido
+## Contenido de la Wiki
 
-### Guias
-- [Reglas](Reglas)
-- [Guia de uso de la Wiki](Guia-de-la-Wiki)
-- [Estructura del repositorio](Estructura-del-Repositorio)
+### Guias y documentacion
+- Regla del curso
+- Guia de uso de la Wiki
+- Estructura del repositorio
 
 ### Entregas
-- [Diagramas UML individuales](Diagramas-UML-individuales)
-- [Diagramas UML parejas](Diagramas-UML-parejas)
-- [Proyecto Final](Proyecto-Final)
+- Diagramas UML individuales
+- Diagramas UML en parejas
+- Proyecto Final
 
 ---
 
 ## Observaciones
-Toda la documentacion del curso se encuentra organizada en la Wiki del repositorio.  
-Cada entrega tiene su propia pagina con descripcion, instrucciones y evidencias.
+Toda la documentacion del curso se encuentra organizada en esta Wiki.  
+Cada entrega cuenta con su propia pagina, donde se incluyen:
+- Descripcion
+- Instrucciones
+- Evidencias
 
-
+---
 
 # Diagramas UML individuales
-## Yeremy Vega Pineda:
-<img width="1155" height="847" alt="image" src="https://github.com/user-attachments/assets/284da5d8-b3fe-473d-aac6-13ec145dc839" />
 
-## Stefany Daniela Morales Márquez:
-<img width="473" height="420" alt="Diagrama Stefany" src="https://github.com/user-attachments/assets/a2149a0a-0864-4e84-bfaa-21c99496f83f"/>
+### Yeremy Vega Pineda
+<img src="https://github.com/user-attachments/assets/284da5d8-b3fe-473d-aac6-13ec145dc839" />
 
+---
 
-# Diagramas UML parejas
-## Yeremy Vega Pineda:
-<img width="1405" height="994" alt="image" src="https://github.com/user-attachments/assets/839b337c-3434-458f-9709-ffaa35e8ae5d" />
+### Stefany Daniela Morales Marquez
+<img src="https://github.com/user-attachments/assets/a2149a0a-0864-4e84-bfaa-21c99496f83f" />
 
-## Stefany Daniela Morales Márquez:
-<img width="1152" height="815" alt="image" src="https://github.com/user-attachments/assets/697495a0-91f2-48ad-ae43-4104c71f19ae" />
+---
 
+# Diagramas UML en parejas
 
+### Yeremy Vega Pineda
+<img src="https://github.com/user-attachments/assets/839b337c-3434-458f-9709-ffaa35e8ae5d" />
+
+---
+
+### Stefany Daniela Morales Marquez
+<img src="https://github.com/user-attachments/assets/697495a0-91f2-48ad-ae43-4104c71f19ae" />
