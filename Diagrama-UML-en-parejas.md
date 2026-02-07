@@ -1,5 +1,3 @@
-# Diagramas UML en parejas
-
 ### Yeremy Vega Pineda
 <div align="center">
   <img src="https://github.com/user-attachments/assets/839b337c-3434-458f-9709-ffaa35e8ae5d" width="85%" />
