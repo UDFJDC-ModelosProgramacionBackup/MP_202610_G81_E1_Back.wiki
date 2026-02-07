@@ -36,14 +36,3 @@
 - [Diagramas UML individuales](Diagrama-UML-individuales)
 - [Diagramas UML en parejas](Diagrama-UML-en-parejas)
 
----
-
-## Observaciones
-Toda la documentacion del curso se encuentra organizada en esta Wiki.  
-Cada entrega cuenta con su propia pagina, donde se incluyen:
-- Descripcion
-- Instrucciones
-- Evidencias
-
----
-
