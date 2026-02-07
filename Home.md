@@ -28,7 +28,7 @@
 ## Contenido de la Wiki
 
 ### Guias y documentacion
-- [Reglas](Reglas)
+- [Lanzamiento](Reglas)
 - [Guia de uso de la Wiki ](Wiki)
 - [Estructura del repositorio ](Estructura)
 
