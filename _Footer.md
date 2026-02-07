@@ -28,14 +28,13 @@
 ## Contenido de la Wiki
 
 ### Guias y documentacion
-- Regla del curso
-- Guia de uso de la Wiki
-- Estructura del repositorio
+- Reglas(Reglas)
+- Guia de uso de la Wiki (Wiki)
+- Estructura del repositorio (Estructura)
 
 ### Entregas
-- Diagramas UML individuales
-- Diagramas UML en parejas
-- Proyecto Final
+- Diagramas UML individuales (Diagrama-UML-individuales)
+- Diagramas UML en parejas (Diagrama-UML-parejas)
 
 ---
 
