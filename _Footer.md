@@ -48,6 +48,7 @@ Cada entrega tiene su propia pagina con descripcion, instrucciones y evidencias.
 # Diagramas UML parejas
 ## Yeremy Vega Pineda:
 <img width="1405" height="994" alt="image" src="https://github.com/user-attachments/assets/839b337c-3434-458f-9709-ffaa35e8ae5d" />
+
 ## Stefany Daniela Morales Márquez:
 <img width="1152" height="815" alt="image" src="https://github.com/user-attachments/assets/697495a0-91f2-48ad-ae43-4104c71f19ae" />
 
