@@ -33,8 +33,8 @@
 - [Estructura del repositorio ](Estructura)
 
 ### Entregas
-- [Diagramas UML individuales ](Diagrama-UML-individuales)
-- [Diagramas UML en parejas ](Diagrama-UML-en-parejas)
+- [Diagramas UML individuales](Diagrama-UML-individuales)
+- [Diagramas UML en parejas](Diagrama-UML-en-parejas)
 
 ---
 
