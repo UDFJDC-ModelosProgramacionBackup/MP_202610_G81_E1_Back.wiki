@@ -1,4 +1,5 @@
-## Nombre del equipo: 
+## Nombre del equipo
+-
 
 ---
 
