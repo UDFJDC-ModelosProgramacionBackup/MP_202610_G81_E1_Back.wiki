@@ -49,5 +49,6 @@ Cada entrega tiene su propia pagina con descripcion, instrucciones y evidencias.
 ## Yeremy Vega Pineda:
 <img width="1405" height="994" alt="image" src="https://github.com/user-attachments/assets/839b337c-3434-458f-9709-ffaa35e8ae5d" />
 ## Stefany Daniela Morales Márquez:
-![Diagrama Parejas Stefany](https://github.com/user-attachments/assets/30eea316-a869-4905-876a-d7befc3b6c69)
+<img width="1152" height="815" alt="image" src="https://github.com/user-attachments/assets/697495a0-91f2-48ad-ae43-4104c71f19ae" />
+
 
