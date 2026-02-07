@@ -1,6 +1,6 @@
 # MODELOS DE PROGRAMACION
 
-> Wiki oficial del curso **Modelos de Programacion (020-81)**  
+> Wiki oficial del equipo 1 del curso **Modelos de Programacion (020-81)**  
 > Universidad Distrital Francisco Jose de Caldas
 
 ---
