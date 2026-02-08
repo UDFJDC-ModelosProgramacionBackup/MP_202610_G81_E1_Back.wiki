@@ -18,7 +18,7 @@
 | Nombre completo | Codigo | Correo institucional |
 |-----------------|--------|----------------------|
 | Yeremy Vega Pineda | 20242020233 | yevegap@udistrital.edu.co |
-| Stefany Daniela Morales Marquez | 20242020238 | sdmoralesm@udistrital.edu.co |
+| Stefany Daniela Morales Marquez (Lider) | 20242020238 | sdmoralesm@udistrital.edu.co |
 | Juan Pablo Rincon Romero  | 20231020101| jprinconr@udistrital.edu.co |
 | Edgar Andrés Ángel Pulido | 20232020133| eaangelp@udistrital.edu.co|
 | Raul Andrés Diaz Losada  | 20232020058| radiazl@udistrital.edu.co |
