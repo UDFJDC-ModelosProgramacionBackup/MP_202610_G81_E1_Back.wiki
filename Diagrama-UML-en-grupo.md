@@ -17,7 +17,17 @@ AdoptionFollowUp: Proceso de control posterior a la adopción para asegurar el b
 
 MedicalHistory / MedicalEvent / VaccinationRecord: Bloque encargado de la salud. Registra desde antecedentes hasta eventos médicos específicos y el calendario de vacunas.
 
+User: Almacena los datos básicos de identidad (ID, nombre, correo, teléfono) y las funciones de acceso (login/logout) que comparten tanto los adoptantes como los veterinarios.
 
+Adopter: Representa a la persona interesada en adoptar. Incluye atributos específicos para evaluar su perfil, como el tipo de vivienda, si tiene hijos o si posee otras mascotas.
+
+Event: Se utiliza para la planificación de actividades generales (como ferias de adopción o visitas). Permite programar fechas, descripciones y ubicaciones.
+
+Report: Es la entidad encargada de consolidar información. Se genera a partir de la actividad del refugio o eventos específicos para la toma de decisiones.
+
+Messages: Gestiona la comunicación interna del sistema. Registra el contenido, la fecha, quién lo envió y si el mensaje ya fue leído por el receptor.
+
+Vaccine: Define los tipos de vacunas disponibles (nombre) y los campos críticos para la salud de la mascota, como la fecha de aplicación y la fecha de la próxima dosis necesaria.
 
 ### Relaciones
 Herencia (Flechas con triángulo blanco): Indica que un Veterinario y un Adoptante son tipos de Usuarios, compartiendo sus atributos base (email, login).
