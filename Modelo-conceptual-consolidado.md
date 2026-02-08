@@ -1,7 +1,9 @@
 # Diagrama UML en grupo
-> **ℹ️ Créditos:**  
-> El diagrama UML fue diseñado utilizando [Moqups](https://app.moqups.com/).  
-> Se agradece la herramienta por facilitar la creación visual y colaborativa del modelo de datos.
+:::info Créditos
+El diagrama UML fue diseñado utilizando [Moqups](https://app.moqups.com/).  
+Se agradece la herramienta por facilitar la creación visual y colaborativa del modelo de datos.
+:::
+
 <img width="884" height="891" alt="image" src="https://github.com/user-attachments/assets/0358451b-5011-45d5-bcb5-98570b40829b" />
 
 # Glosario del Modelo de Datos
