@@ -1,33 +1,99 @@
 <img width="884" height="891" alt="image" src="https://github.com/user-attachments/assets/0358451b-5011-45d5-bcb5-98570b40829b" />
 
 ## Glosario de terminos
-User: Clase base que contiene la información de acceso y contacto. De ella heredan Adopter y Veterinarian.
+# Glosario del Modelo de Datos
+## Sistema de Adopcion
 
-Pet: El núcleo del sistema. Almacena características físicas, de temperamento y estado de disponibilidad.
+---
 
-Shelter: Entidad que administra las mascotas, los veterinarios asignados y genera reportes operativos.
+## 1. Modulo de Actores y Comunicacion
 
-AdoptionRequest: Documento inicial donde el adoptante manifiesta interés. Actúa como un "filtro" antes de pasar a fases más serias.
+**`User` (Usuario)**  
+Clase base que centraliza la identidad y seguridad del sistema (`login`, `logout`, `profile`).  
+Actua como superclase para especializar los roles del sistema.
 
-TrialCohabitation: Un periodo temporal donde la mascota vive con el adoptante para evaluar la compatibilidad antes de la adopción definitiva.
+**`Adopter` (Adoptante)**  
+Usuario especializado que busca adoptar.  
+Contiene atributos de idoneidad del hogar como:
+- `housingType`
+- `hasChildren`
+- `hasOtherPets`
 
-Adoption: El registro legal y final del proceso de transferencia de la mascota.
+**`Veterinarian` (Veterinario)**  
+Profesional clinico del refugio.  
+Gestiona registros medicos, aplica vacunas y es responsable del seguimiento post-adopcion.
 
-AdoptionFollowUp: Proceso de control posterior a la adopción para asegurar el bienestar de la mascota en su nuevo hogar.
+**`Shelter` (Refugio)**  
+Entidad administrativa principal que gestiona:
+- Inventario de mascotas
+- Equipo veterinario
+- Generacion de reportes de gestion
 
-MedicalHistory / MedicalEvent / VaccinationRecord: Bloque encargado de la salud. Registra desde antecedentes hasta eventos médicos específicos y el calendario de vacunas.
+**`Messages` (Mensajes)**  
+Entidad de comunicacion asincrona.  
+Utiliza atributos como `senderId` para vincular usuarios con el refugio sin saturar el diagrama de relaciones.
 
-User: Almacena los datos básicos de identidad (ID, nombre, correo, teléfono) y las funciones de acceso (login/logout) que comparten tanto los adoptantes como los veterinarios.
+---
 
-Adopter: Representa a la persona interesada en adoptar. Incluye atributos específicos para evaluar su perfil, como el tipo de vivienda, si tiene hijos o si posee otras mascotas.
+## 2. Modulo de Identidad y Salud Animal
 
-Event: Se utiliza para la planificación de actividades generales (como ferias de adopción o visitas). Permite programar fechas, descripciones y ubicaciones.
+**`Pet` (Mascota)**  
+Entidad central que contiene el perfil detallado de la mascota:
+- `temperament`
+- `specialNeeds`
+- `activityLevel`
+- `origin`
 
-Report: Es la entidad encargada de consolidar información. Se genera a partir de la actividad del refugio o eventos específicos para la toma de decisiones.
+**`MedicalHistory` (Historial Medico)**  
+Nodo central de salud que agrupa:
+- Condicion de llegada
+- Estado de esterilizacion
+- Registros clinicos
 
-Messages: Gestiona la comunicación interna del sistema. Registra el contenido, la fecha, quién lo envió y si el mensaje ya fue leído por el receptor.
+**`MedicalEvent` (Evento Medico)**  
+Registro de hitos clinicos significativos como:
+- Cirugias
+- Accidentes
+- Enfermedades detectadas
 
-Vaccine: Define los tipos de vacunas disponibles (nombre) y los campos críticos para la salud de la mascota, como la fecha de aplicación y la fecha de la próxima dosis necesaria.
+**`VaccinationRecord` (Registro de Vacunas)**  
+Historial de inmunizaciones que vincula a la mascota con las vacunas aplicadas.
+
+**`Vaccine` (Vacuna)**  
+Definicion tecnica del biologico:
+- `name`
+- `nextDoseDate`
+
+---
+
+## 3. Modulo de Procesos de Adopcion
+
+**`AdoptionRequest` (Solicitud de Adopcion)**  
+Registro del interes formal de un adoptante por una mascota, sujeto a aprobacion.
+
+**`TrialCohabitation` (Convivencia de Prueba)**  
+Periodo evaluativo con fechas definidas para medir la adaptacion mutua.
+
+**`Adoption` (Adopcion)**  
+Vinculo legal finalizado.  
+Incluye metodos para:
+- Gestionar retornos
+- Actualizar el historial de la mascota
+
+**`AdoptionFollowUp` (Seguimiento de Adopcion)**  
+Tareas de monitoreo post-adopcion lideradas por un veterinario asignado.
+
+**`Event` (Evento)**  
+Actividades publicas como:
+- Ferias
+- Talleres  
+Organizadas por el refugio para promover adopciones.
+
+**`Report` (Reporte)**  
+Instrumento estadistico para medir:
+- Exito de adopciones
+- Retornos
+- Eventos medicos
 
 ### Relaciones
 Herencia: Indica que un Veterinario y un Adoptante son tipos de Usuarios, compartiendo sus atributos base (email, login).
