@@ -146,16 +146,7 @@ La clase `Messages` está vinculada al `userId`.
 
 ---
 
-## 3. Reglas de la Prueba de Convivencia
-**Pregunta:**  
-En `TrialCohabitation`, ¿qué sucede si el resultado es negativo?  
-
-**Contexto / Comentario:**  
-¿El sistema dispara automáticamente un cambio de estado en la mascota a `"Disponible"` nuevamente?
-
----
-
-## 4. Propiedad de los Reportes
+## 3. Propiedad de los Reportes
 **Pregunta:**  
 La clase `Report` está conectada a `Shelter` y `Event`.  
 
@@ -165,7 +156,7 @@ La clase `Report` está conectada a `Shelter` y `Event`.
 
 ---
 
-## 5. Multi-refugio
+## 4. Multi-refugio
 **Pregunta:**  
 El modelo sugiere que una `Pet` pertenece a un `Shelter`.  
 
