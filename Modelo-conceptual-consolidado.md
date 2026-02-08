@@ -1,6 +1,6 @@
+# Diagrama UML en grupo
 <img width="884" height="891" alt="image" src="https://github.com/user-attachments/assets/0358451b-5011-45d5-bcb5-98570b40829b" />
 
-## Glosario de terminos
 # Glosario del Modelo de Datos
 ## Sistema de Adopcion
 
@@ -95,14 +95,93 @@ Instrumento estadistico para medir:
 - Retornos
 - Eventos medicos
 
-### Relaciones
-Herencia: Indica que un Veterinario y un Adoptante son tipos de Usuarios, compartiendo sus atributos base (email, login).
+## Relaciones del Modelo de Datos
 
-Composición: Indica una relación de propiedad fuerte. Por ejemplo, un Shelter "posee" sus Pets. Si el refugio desaparece en el sistema, la gestión de esas mascotas queda huérfana.
+### Formato
+Relacion | Tipo | Justificacion Tecnica y de Negocio
 
-Agregación: Una relación de "tiene un", pero más flexible. Una MedicalHistory agrega MedicalEvents.
+---
 
-Asociación Directa: Conexiones operativas. Por ejemplo, un Veterinarian realiza un AdoptionFollowUp o está asignado a un Shelter.
+**User con Adopter y Veterinarian**  
+- **Tipo:** Herencia  
+- **Justificacion:**  
+  Define que ambos son tipos de usuarios con acceso al sistema, heredando atributos de seguridad y contacto.
+
+**Shelter con Pet**  
+- **Tipo:** Agregacion  
+- **Justificacion:**  
+  El refugio posee un inventario de mascotas. Se usa agregacion porque la mascota preexiste y sobrevive a su estancia en un refugio especifico.
+
+**Shelter con Veterinarian**  
+- **Tipo:** Agregacion  
+- **Justificacion:**  
+  Representa el equipo medico del refugio. Un veterinario puede trabajar en un refugio pero mantiene su identidad profesional independiente.
+
+**Pet con MedicalHistory**  
+- **Tipo:** Composicion  
+- **Justificacion:**  
+  Relacion existencial fuerte. El historial clinico es una parte intrinseca de la mascota; si la mascota se elimina, su historial no tiene proposito.
+
+**MedicalHistory con MedicalEvent**  
+- **Tipo:** Composicion  
+- **Justificacion:**  
+  Los eventos (cirugias, accidentes) son registros atomicos que pertenecen exclusivamente a un historial medico.
+
+**MedicalHistory con VaccinationRecord**  
+- **Tipo:** Composicion  
+- **Justificacion:**  
+  El carnet de vacunacion es parte del expediente; su vida util esta ligada a la permanencia del historial clinico.
+
+**VaccinationRecord con Vaccine**  
+- **Tipo:** Asociacion (1:1)  
+- **Justificacion:**  
+  Vincula una entrada del historial con la definicion tecnica de la vacuna aplicada.
+
+**Veterinarian con AdoptionFollowUp**  
+- **Tipo:** Asociacion (1:*)  
+- **Justificacion:**  
+  Cumple el requisito de asignar a un profesional como responsable del bienestar del animal tras la adopcion.
+
+**Adopter con AdoptionRequest**  
+- **Tipo:** Asociacion (1:*)  
+- **Justificacion:**  
+  Permite rastrear todas las intenciones de adopcion de un usuario, independientemente de si fueron aprobadas o no.
+
+**AdoptionRequest con Pet**  
+- **Tipo:** Asociacion (*:1)  
+- **Justificacion:**  
+  Vincula la solicitud con el animal especifico en el que el interesado puso su atencion.
+
+**Adopter con Adoption**  
+- **Tipo:** Asociacion (1:1)  
+- **Justificacion:**  
+  Representa el vinculo legal y la responsabilidad final del adoptante sobre la mascota tras formalizar el proceso.
+
+**Pet con Adoption**  
+- **Tipo:** Asociacion (1:*)  
+- **Justificacion:**  
+  Permite mantener el rastro de todas las adopciones (exitosas o fallidas) que ha tenido un animal a lo largo de su vida.
+
+**Adopter con TrialCohabitation**  
+- **Tipo:** Asociacion (1:*)  
+- **Justificacion:**  
+  Gestiona el proceso de prueba donde el adoptante convive temporalmente con el animal.
+
+**Shelter con Event**  
+- **Tipo:** Asociacion (1:*)  
+- **Justificacion:**  
+  El refugio actua como organizador de actividades externas (ferias, talleres) para la comunidad.
+
+**Shelter con Report**  
+- **Tipo:** Asociacion (1:*)  
+- **Justificacion:**  
+  Permite al administrador extraer metricas de rendimiento y salud de la operacion del refugio.
+
+**User con Messages y Shelter**  
+- **Tipo:** Asociacion (Atributo)  
+- **Justificacion:**  
+  Implementada mediante IDs para permitir la comunicacion directa sin crear dependencias circulares complejas en el codigo.
+
 
 ## Preguntas
 
