@@ -118,14 +118,51 @@ Instrumento estadistico para medir:
 
 
 
-## Preguntas
+# Preguntas del Modelo de Datos
 
-Jerarquía de Usuarios: ¿Un Veterinario puede ser también un Adoptante? Actualmente, el modelo los separa. Si un veterinario quiere adoptar, ¿tendría que crear una cuenta diferente?
+---
 
-Gestión de Mensajes: La clase Messages está vinculada al userId. ¿Los mensajes son solo entre Usuarios y el Refugio, o pueden chatear el Adoptante y el Veterinario directamente?
+## 1. Jerarquía de Usuarios
+**Pregunta:**  
+¿Un `Veterinarian` puede ser también un `Adopter`?  
 
-Reglas de la Prueba de Convivencia: En TrialCohabitation, ¿qué sucede si el resultado es negativo? ¿El sistema dispara automáticamente un cambio de estado en la mascota a "Disponible" nuevamente?
+**Contexto / Comentario:**  
+Actualmente, el modelo los separa. Si un veterinario quiere adoptar, ¿tendría que crear una cuenta diferente?
 
-Propiedad de los Reportes: La clase Report está conectada a Shelter y Event. ¿Quién tiene permiso para generar qué reportes? ¿El adoptante tiene acceso a reportes médicos detallados o solo a una versión simplificada?
+---
 
-Multi-refugio: El modelo sugiere que una Pet pertenece a un Shelter. ¿Existe la posibilidad de que una mascota sea trasladada entre refugios? (Esto afectaría la relación de composición).
+## 2. Gestión de Mensajes
+**Pregunta:**  
+La clase `Messages` está vinculada al `userId`.  
+
+**Contexto / Comentario:**  
+¿Los mensajes son solo entre Usuarios y el Refugio, o pueden chatear el `Adopter` y el `Veterinarian` directamente?
+
+---
+
+## 3. Reglas de la Prueba de Convivencia
+**Pregunta:**  
+En `TrialCohabitation`, ¿qué sucede si el resultado es negativo?  
+
+**Contexto / Comentario:**  
+¿El sistema dispara automáticamente un cambio de estado en la mascota a `"Disponible"` nuevamente?
+
+---
+
+## 4. Propiedad de los Reportes
+**Pregunta:**  
+La clase `Report` está conectada a `Shelter` y `Event`.  
+
+**Contexto / Comentario:**  
+¿Quién tiene permiso para generar qué reportes?  
+¿El adoptante tiene acceso a reportes médicos detallados o solo a una versión simplificada?
+
+---
+
+## 5. Multi-refugio
+**Pregunta:**  
+El modelo sugiere que una `Pet` pertenece a un `Shelter`.  
+
+**Contexto / Comentario:**  
+¿Existe la posibilidad de que una mascota sea trasladada entre refugios?  
+(Esto afectaría la relación de composición).
