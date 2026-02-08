@@ -17,7 +17,7 @@ AdoptionFollowUp: Proceso de control posterior a la adopción para asegurar el b
 
 MedicalHistory / MedicalEvent / VaccinationRecord: Bloque encargado de la salud. Registra desde antecedentes hasta eventos médicos específicos y el calendario de vacunas.
 
-# Relaciones
+### Relaciones
 Herencia (Flechas con triángulo blanco): Indica que un Veterinario y un Adoptante son tipos de Usuarios, compartiendo sus atributos base (email, login).
 
 Composición (Rombo negro): Indica una relación de propiedad fuerte. Por ejemplo, un Shelter "posee" sus Pets. Si el refugio desaparece en el sistema, la gestión de esas mascotas queda huérfana.
