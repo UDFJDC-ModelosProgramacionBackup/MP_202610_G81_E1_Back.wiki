@@ -1,5 +1,6 @@
 # Diagrama UML en grupo
->[!NOTE]
+
+>[!IMPORTANT]
 >El diagrama UML fue diseñado utilizando [Moqups](https://app.moqups.com/).  
 >Se agradece la herramienta por facilitar la creación visual y colaborativa del modelo de datos.
 
