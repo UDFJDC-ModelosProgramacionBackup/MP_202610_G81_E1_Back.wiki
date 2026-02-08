@@ -97,90 +97,25 @@ Instrumento estadistico para medir:
 
 ## Relaciones del Modelo de Datos
 
-### Formato
-Relacion | Tipo | Justificacion Tecnica y de Negocio
+| Relación | Tipo | Justificación Técnica y de Negocio |
+|----------|------|-----------------------------------|
+| User — Adopter / Veterinarian | Herencia | Define que ambos son tipos de usuarios con acceso al sistema, heredando atributos de seguridad y contacto. |
+| Shelter — Pet | Agregación | El refugio posee un inventario de mascotas. Se usa agregación porque la mascota preexiste y sobrevive a su estancia en un refugio específico. |
+| Shelter — Veterinarian | Agregación | Representa el equipo médico del refugio. Un veterinario puede trabajar en un refugio pero mantiene su identidad profesional independiente. |
+| Pet — MedicalHistory | Composición | Relación existencial fuerte. El historial clínico es una parte intrínseca de la mascota; si la mascota se elimina, su historial no tiene propósito. |
+| MedicalHistory — MedicalEvent | Composición | Los eventos (cirugías, accidentes) son registros atómicos que pertenecen exclusivamente a un historial médico. |
+| MedicalHistory — VaccinationRecord | Composición | El carnet de vacunación es parte del expediente; su vida útil está ligada a la permanencia del historial clínico. |
+| VaccinationRecord — Vaccine | Asociación (1:1) | Vincula una entrada del historial con la definición técnica de la vacuna aplicada. |
+| Veterinarian — AdoptionFollowUp | Asociación (1:*) | Cumple el requisito de asignar a un profesional como responsable del bienestar del animal tras la adopción. |
+| Adopter — AdoptionRequest | Asociación (1:*) | Permite rastrear todas las intenciones de adopción de un usuario, independientemente de si fueron aprobadas o no. |
+| AdoptionRequest — Pet | Asociación (*:1) | Vincula la solicitud con el animal específico en el que el interesado puso su atención. |
+| Adopter — Adoption | Asociación (1:1) | Representa el vínculo legal y la responsabilidad final del adoptante sobre la mascota tras formalizar el proceso. |
+| Pet — Adoption | Asociación (1:*) | Permite mantener el rastro de todas las adopciones (exitosas o fallidas) que ha tenido un animal a lo largo de su vida. |
+| Adopter — TrialCohabitation | Asociación (1:*) | Gestiona el proceso de prueba donde el adoptante convive temporalmente con el animal. |
+| Shelter — Event | Asociación (1:*) | El refugio actúa como organizador de actividades externas (ferias, talleres) para la comunidad. |
+| Shelter — Report | Asociación (1:*) | Permite al administrador extraer métricas de rendimiento y salud de la operación del refugio. |
+| User — Messages — Shelter | Asociación (Atributo) | Implementada mediante IDs para permitir la comunicación directa sin crear dependencias circulares complejas en el código. |
 
----
-
-**User con Adopter y Veterinarian**  
-- **Tipo:** Herencia  
-- **Justificacion:**  
-  Define que ambos son tipos de usuarios con acceso al sistema, heredando atributos de seguridad y contacto.
-
-**Shelter con Pet**  
-- **Tipo:** Agregacion  
-- **Justificacion:**  
-  El refugio posee un inventario de mascotas. Se usa agregacion porque la mascota preexiste y sobrevive a su estancia en un refugio especifico.
-
-**Shelter con Veterinarian**  
-- **Tipo:** Agregacion  
-- **Justificacion:**  
-  Representa el equipo medico del refugio. Un veterinario puede trabajar en un refugio pero mantiene su identidad profesional independiente.
-
-**Pet con MedicalHistory**  
-- **Tipo:** Composicion  
-- **Justificacion:**  
-  Relacion existencial fuerte. El historial clinico es una parte intrinseca de la mascota; si la mascota se elimina, su historial no tiene proposito.
-
-**MedicalHistory con MedicalEvent**  
-- **Tipo:** Composicion  
-- **Justificacion:**  
-  Los eventos (cirugias, accidentes) son registros atomicos que pertenecen exclusivamente a un historial medico.
-
-**MedicalHistory con VaccinationRecord**  
-- **Tipo:** Composicion  
-- **Justificacion:**  
-  El carnet de vacunacion es parte del expediente; su vida util esta ligada a la permanencia del historial clinico.
-
-**VaccinationRecord con Vaccine**  
-- **Tipo:** Asociacion (1:1)  
-- **Justificacion:**  
-  Vincula una entrada del historial con la definicion tecnica de la vacuna aplicada.
-
-**Veterinarian con AdoptionFollowUp**  
-- **Tipo:** Asociacion (1:*)  
-- **Justificacion:**  
-  Cumple el requisito de asignar a un profesional como responsable del bienestar del animal tras la adopcion.
-
-**Adopter con AdoptionRequest**  
-- **Tipo:** Asociacion (1:*)  
-- **Justificacion:**  
-  Permite rastrear todas las intenciones de adopcion de un usuario, independientemente de si fueron aprobadas o no.
-
-**AdoptionRequest con Pet**  
-- **Tipo:** Asociacion (*:1)  
-- **Justificacion:**  
-  Vincula la solicitud con el animal especifico en el que el interesado puso su atencion.
-
-**Adopter con Adoption**  
-- **Tipo:** Asociacion (1:1)  
-- **Justificacion:**  
-  Representa el vinculo legal y la responsabilidad final del adoptante sobre la mascota tras formalizar el proceso.
-
-**Pet con Adoption**  
-- **Tipo:** Asociacion (1:*)  
-- **Justificacion:**  
-  Permite mantener el rastro de todas las adopciones (exitosas o fallidas) que ha tenido un animal a lo largo de su vida.
-
-**Adopter con TrialCohabitation**  
-- **Tipo:** Asociacion (1:*)  
-- **Justificacion:**  
-  Gestiona el proceso de prueba donde el adoptante convive temporalmente con el animal.
-
-**Shelter con Event**  
-- **Tipo:** Asociacion (1:*)  
-- **Justificacion:**  
-  El refugio actua como organizador de actividades externas (ferias, talleres) para la comunidad.
-
-**Shelter con Report**  
-- **Tipo:** Asociacion (1:*)  
-- **Justificacion:**  
-  Permite al administrador extraer metricas de rendimiento y salud de la operacion del refugio.
-
-**User con Messages y Shelter**  
-- **Tipo:** Asociacion (Atributo)  
-- **Justificacion:**  
-  Implementada mediante IDs para permitir la comunicacion directa sin crear dependencias circulares complejas en el codigo.
 
 
 ## Preguntas
