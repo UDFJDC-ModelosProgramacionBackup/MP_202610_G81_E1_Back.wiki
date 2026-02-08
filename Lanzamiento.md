@@ -9,7 +9,7 @@
 |-----------------|--------|----------------------|
 | Yeremy Vega Pineda | 20242020233 | yevegap@udistrital.edu.co |
 | Stefany Daniela Morales Marquez | 20242020238 | sdmoralesm@udistrital.edu.co |
-| Nombre Apellido | 20XXXXXXX | correo3@correo.edu |
+| Juan Pablo Rincon Romero | 20231020101| jprinconr@udistrital.edu.co |
 | Nombre Apellido | 20XXXXXXX | correo4@correo.edu |
 | Nombre Apellido | 20XXXXXXX | correo5@correo.edu |
 
