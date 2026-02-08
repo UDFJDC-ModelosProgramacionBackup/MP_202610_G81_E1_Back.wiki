@@ -1,5 +1,4 @@
-## Nombre del equipo
-ByteMeow
+## ByteMeow
 
 ---
 
