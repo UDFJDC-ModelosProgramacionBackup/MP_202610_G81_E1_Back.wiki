@@ -17,6 +17,8 @@ AdoptionFollowUp: Proceso de control posterior a la adopción para asegurar el b
 
 MedicalHistory / MedicalEvent / VaccinationRecord: Bloque encargado de la salud. Registra desde antecedentes hasta eventos médicos específicos y el calendario de vacunas.
 
+
+
 ### Relaciones
 Herencia (Flechas con triángulo blanco): Indica que un Veterinario y un Adoptante son tipos de Usuarios, compartiendo sus atributos base (email, login).
 
@@ -27,3 +29,13 @@ Agregación (Rombo blanco): Una relación de "tiene un", pero más flexible. Una
 Asociación Directa (Líneas simples): Conexiones operativas. Por ejemplo, un Veterinarian realiza un AdoptionFollowUp o está asignado a un Shelter.
 
 ## Preguntas
+
+Jerarquía de Usuarios: ¿Un Veterinario puede ser también un Adoptante? Actualmente, el modelo los separa. Si un veterinario quiere adoptar, ¿tendría que crear una cuenta diferente?
+
+Gestión de Mensajes: La clase Messages está vinculada al userId. ¿Los mensajes son solo entre Usuarios y el Refugio, o pueden chatear el Adoptante y el Veterinario directamente?
+
+Reglas de la Prueba de Convivencia: En TrialCohabitation, ¿qué sucede si el resultado es negativo? ¿El sistema dispara automáticamente un cambio de estado en la mascota a "Disponible" nuevamente?
+
+Propiedad de los Reportes: La clase Report está conectada a Shelter y Event. ¿Quién tiene permiso para generar qué reportes? ¿El adoptante tiene acceso a reportes médicos detallados o solo a una versión simplificada?
+
+Multi-refugio: El modelo sugiere que una Pet pertenece a un Shelter. ¿Existe la posibilidad de que una mascota sea trasladada entre refugios? (Esto afectaría la relación de composición).
