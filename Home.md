@@ -35,5 +35,5 @@
 ### Entregas
 - [Diagramas UML individuales](Diagrama-UML-individuales)
 - [Diagramas UML en parejas](Diagrama-UML-en-parejas)
-- [Diagrama UML en grupo](Diagrama-UML-en-grupo)
+- [Modelo conceptual consolidado](Modelo-conceptual-consolidado)
 
