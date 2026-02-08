@@ -11,3 +11,8 @@
 </div>
 
 ---
+
+### Edgar Andres Angel Pulido
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/19eec647-7dcc-4984-bce0-8baf05be538b" width="85%" />
+</div>
