@@ -26,6 +26,6 @@
 
 ### Juan Pablo Rincon Romero 
 <div align="center">
- ![WhatsApp Image 2026-02-08 at 11 13 06 PM](https://github.com/user-attachments/assets/19f12070-af2b-436b-95b9-4341409c112e)
+  <img src= https://github.com/user-attachments/assets/19f12070-af2b-436b-95b9-4341409c112e>
 </div>
 
