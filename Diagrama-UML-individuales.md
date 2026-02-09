@@ -26,6 +26,6 @@
 
 ### Juan Pablo Rincon Romero 
 <div align="center">
-  <img src= https://github.com/user-attachments/assets/19f12070-af2b-436b-95b9-4341409c112e>
+  <img src= "https://github.com/user-attachments/assets/19f12070-af2b-436b-95b9-4341409c112e">
 </div>
 
