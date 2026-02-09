@@ -1,4 +1,4 @@
-### Yeremy Vega Pineda
+### Yeremy Vega Pinedaa
 <div align="center">
   <img src="https://github.com/user-attachments/assets/284da5d8-b3fe-473d-aac6-13ec145dc839" width="85%" />
 </div>
