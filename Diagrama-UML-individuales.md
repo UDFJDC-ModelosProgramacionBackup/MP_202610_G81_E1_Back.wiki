@@ -24,3 +24,8 @@
   <img src="https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E1_Back/blob/87e371f55a897cf4d2ee63e9102d74666c2ebccd/img/Diagrama%20Raul.png" width="85%" />
 </div>
 
+### Juan Pablo Rincon Romero 
+<div align="center">
+ ![WhatsApp Image 2026-02-08 at 11 13 06 PM](https://github.com/user-attachments/assets/19f12070-af2b-436b-95b9-4341409c112e)
+</div>
+
