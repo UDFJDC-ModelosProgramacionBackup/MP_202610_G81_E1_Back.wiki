@@ -16,3 +16,11 @@
 <div align="center">
   <img src="https://github.com/user-attachments/assets/19eec647-7dcc-4984-bce0-8baf05be538b" width="85%" />
 </div>
+
+---
+
+### Raul Andres Diaz Losada
+<div align="center">
+  <img src="https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E1_Back/blob/87e371f55a897cf4d2ee63e9102d74666c2ebccd/img/Diagrama%20Raul.png" width="85%" />
+</div>
+
