@@ -1,165 +1,274 @@
-# Diagrama UML en grupo
+# Diagrama UML en Grupo
 
->[!IMPORTANT]
->El diagrama UML fue diseñado utilizando [Moqups](https://app.moqups.com/).  
->Se agradece la herramienta por facilitar la creación visual y colaborativa del modelo de datos.
-
+> [!IMPORTANT]
+> El diagrama UML fue diseñado utilizando [Moqups](https://app.moqups.com/).
+> La herramienta permitio modelar de forma colaborativa las relaciones estructurales y los modulos funcionales del sistema.
 
 <img width="884" height="891" alt="image" src="https://github.com/user-attachments/assets/0358451b-5011-45d5-bcb5-98570b40829b" />
 
 # Glosario del Modelo de Datos
-## Sistema de Adopcion
+## Sistema de Adopcion de Mascotas
 
 ---
 
-## 1. Modulo de Actores y Comunicacion
+# 1. Modulo de Actores y Comunicacion
 
-**`User` (Usuario)**  
-Clase base que centraliza la identidad y seguridad del sistema (`login`, `logout`, `profile`).  
-Actua como superclase para especializar los roles del sistema.
+## `User` (Usuario) — <<abstract>>
+Clase base abstracta que centraliza la identidad, autenticacion y operaciones comunes del sistema (`login`, `logout`, `updateProfile`).
+Define la estructura comun para los distintos roles.
 
-**`Adopter` (Adoptante)**  
-Usuario especializado que busca adoptar.  
-Contiene atributos de idoneidad del hogar como:
+---
+
+## `Adopter` (Adoptante)
+Especializacion de `User`.
+Representa al usuario interesado en adoptar una mascota.
+
+Atributos clave de idoneidad del hogar:
 - `housingType`
 - `hasChildren`
 - `hasOtherPets`
 
-**`Veterinarian` (Veterinario)**  
-Profesional clinico del refugio.  
-Gestiona registros medicos, aplica vacunas y es responsable del seguimiento post-adopcion.
-
-**`Shelter` (Refugio)**  
-Entidad administrativa principal que gestiona:
-- Inventario de mascotas
-- Equipo veterinario
-- Generacion de reportes de gestion
-
-**`Messages` (Mensajes)**  
-Entidad de comunicacion asincrona.  
-Utiliza atributos como `senderId` para vincular usuarios con el refugio sin saturar el diagrama de relaciones.
+Permite:
+- Solicitar adopciones
+- Iniciar convivencias de prueba
+- Recibir notificaciones
+- Publicar resenas
 
 ---
 
-## 2. Modulo de Identidad y Salud Animal
+## `Veterinarian` (Veterinario)
+Profesional del refugio responsable del control sanitario.
 
-**`Pet` (Mascota)**  
-Entidad central que contiene el perfil detallado de la mascota:
+Funciones principales:
+- Registrar eventos medicos
+- Aplicar vacunas
+- Realizar seguimiento post-adopcion
+- Actualizar historial clinico
+
+---
+
+## `Shelter` (Refugio)
+Entidad administrativa que gestiona:
+
+- Inventario de mascotas
+- Equipo veterinario
+- Solicitudes de adopcion
+- Eventos publicos
+- Reportes estadisticos
+
+Representa el eje organizativo del sistema.
+
+---
+
+## `Message` (Mensaje)
+Entidad de comunicacion asincrona entre `Adopter` y `Shelter`.
+
+Incluye:
+- `content`
+- `timestamp`
+- `isRead`
+
+Permite coordinar visitas, resolver dudas y mantener comunicacion formal durante el proceso de adopcion.
+
+---
+
+## `Notification` (Notificacion)
+Entidad generada automaticamente por el sistema.
+
+Se utiliza para:
+- Recordatorios de vacunacion
+- Avisos de seguimiento
+- Alertas de fin de convivencia de prueba
+- Confirmaciones de eventos
+
+Incluye:
+- `type`
+- `message`
+- `date`
+- `status`
+
+Se asocia a `User`.
+
+---
+
+## `Review` (Resena)
+Valoracion publica realizada por un adoptante sobre una mascota adoptada.
+
+Incluye:
+- `rating`
+- `comment`
+- `date`
+
+Permite fortalecer la transparencia y generar confianza en futuros adoptantes.
+
+---
+
+# 2. Modulo de Identidad y Salud Animal
+
+## `Pet` (Mascota)
+Entidad central del sistema.
+
+Contiene:
+- Informacion basica (nombre, especie, raza, edad, sexo, tamano)
 - `temperament`
 - `specialNeeds`
 - `activityLevel`
 - `origin`
+- `goodWithKids`
+- `goodWithPets`
+- `spaceRequired`
 
-**`MedicalHistory` (Historial Medico)**  
-Nodo central de salud que agrupa:
+Representa el perfil completo disponible para adopcion.
+
+---
+
+## `MedicalHistory` (Historial Medico)
+Componente compuesto de `Pet`.
+
+Agrupa:
 - Condicion de llegada
 - Estado de esterilizacion
-- Registros clinicos
+- Fecha del ultimo control
+- Eventos medicos
+- Registro de vacunacion
 
-**`MedicalEvent` (Evento Medico)**  
-Registro de hitos clinicos significativos como:
+---
+
+## `MedicalEvent` (Evento Medico)
+Registro clinico significativo como:
+
 - Cirugias
 - Accidentes
-- Enfermedades detectadas
+- Enfermedades
+- Diagnosticos relevantes
 
-**`VaccinationRecord` (Registro de Vacunas)**  
-Historial de inmunizaciones que vincula a la mascota con las vacunas aplicadas.
+---
 
-**`Vaccine` (Vacuna)**  
-Definicion tecnica del biologico:
+## `VaccinationRecord` (Registro de Vacunas)
+Registro individual de aplicacion de vacunas dentro del historial medico.
+
+---
+
+## `Vaccine` (Vacuna)
+Definicion tecnica del biologico aplicado:
+
 - `name`
+- `applicationDate`
 - `nextDoseDate`
 
 ---
 
-## 3. Modulo de Procesos de Adopcion
+# 3. Modulo de Procesos de Adopcion
 
-**`AdoptionRequest` (Solicitud de Adopcion)**  
-Registro del interes formal de un adoptante por una mascota, sujeto a aprobacion.
+## `AdoptionRequest` (Solicitud de Adopcion)
+Solicitud formal realizada por un adoptante.
+Puede ser aprobada o rechazada por el refugio.
 
-**`TrialCohabitation` (Convivencia de Prueba)**  
-Periodo evaluativo con fechas definidas para medir la adaptacion mutua.
+---
 
-**`Adoption` (Adopcion)**  
-Vinculo legal finalizado.  
-Incluye metodos para:
-- Gestionar retornos
-- Actualizar el historial de la mascota
+## `TrialCohabitation` (Convivencia de Prueba)
+Periodo temporal evaluativo con:
 
-**`AdoptionFollowUp` (Seguimiento de Adopcion)**  
-Tareas de monitoreo post-adopcion lideradas por un veterinario asignado.
+- `startDate`
+- `endDate`
+- `result`
 
-**`Event` (Evento)**  
-Actividades publicas como:
-- Ferias
-- Talleres  
-Organizadas por el refugio para promover adopciones.
+Permite decidir si la adopcion procede.
 
-**`Report` (Reporte)**  
-Instrumento estadistico para medir:
-- Exito de adopciones
+---
+
+## `Adoption` (Adopcion)
+Formalizacion del proceso.
+
+Incluye:
+- Estado
+- Fecha
+- Registro historico
+- Gestion de retornos
+
+Permite mantener trazabilidad completa del ciclo de vida de la mascota.
+
+---
+
+## `AdoptionFollowUp` (Seguimiento de Adopcion)
+Modulo de monitoreo posterior a la adopcion.
+
+Incluye:
+- Frecuencia de control
+- Observaciones
+- Veterinario asignado
+
+Garantiza el bienestar continuo del animal.
+
+---
+
+## `Event` (Evento)
+Actividad organizada por el refugio:
+
+- Ferias de adopcion
+- Jornadas de vacunacion
+- Talleres educativos
+
+---
+
+## `Report` (Reporte)
+Herramienta de analisis y control.
+
+Permite generar metricas sobre:
+- Adopciones exitosas
 - Retornos
 - Eventos medicos
+- Actividades del refugio
 
-## Relaciones del Modelo de Datos
+---
 
-| Relación | Tipo | Justificación Técnica y de Negocio |
-|----------|------|-----------------------------------|
-| User — Adopter / Veterinarian | Herencia | Define que ambos son tipos de usuarios con acceso al sistema, heredando atributos de seguridad y contacto. |
-| Shelter — Pet | Agregación | El refugio posee un inventario de mascotas. Se usa agregación porque la mascota preexiste y sobrevive a su estancia en un refugio específico. |
-| Shelter — Veterinarian | Agregación | Representa el equipo médico del refugio. Un veterinario puede trabajar en un refugio pero mantiene su identidad profesional independiente. |
-| Pet — MedicalHistory | Composición | Relación existencial fuerte. El historial clínico es una parte intrínseca de la mascota; si la mascota se elimina, su historial no tiene propósito. |
-| MedicalHistory — MedicalEvent | Composición | Los eventos (cirugías, accidentes) son registros atómicos que pertenecen exclusivamente a un historial médico. |
-| MedicalHistory — VaccinationRecord | Composición | El carnet de vacunación es parte del expediente; su vida útil está ligada a la permanencia del historial clínico. |
-| VaccinationRecord — Vaccine | Asociación (1:1) | Vincula una entrada del historial con la definición técnica de la vacuna aplicada. |
-| Veterinarian — AdoptionFollowUp | Asociación (1:*) | Cumple el requisito de asignar a un profesional como responsable del bienestar del animal tras la adopción. |
-| Adopter — AdoptionRequest | Asociación (1:*) | Permite rastrear todas las intenciones de adopción de un usuario, independientemente de si fueron aprobadas o no. |
-| AdoptionRequest — Pet | Asociación (*:1) | Vincula la solicitud con el animal específico en el que el interesado puso su atención. |
-| Adopter — Adoption | Asociación (1:1) | Representa el vínculo legal y la responsabilidad final del adoptante sobre la mascota tras formalizar el proceso. |
-| Pet — Adoption | Asociación (1:*) | Permite mantener el rastro de todas las adopciones (exitosas o fallidas) que ha tenido un animal a lo largo de su vida. |
-| Adopter — TrialCohabitation | Asociación (1:*) | Gestiona el proceso de prueba donde el adoptante convive temporalmente con el animal. |
-| Shelter — Event | Asociación (1:*) | El refugio actúa como organizador de actividades externas (ferias, talleres) para la comunidad. |
-| Shelter — Report | Asociación (1:*) | Permite al administrador extraer métricas de rendimiento y salud de la operación del refugio. |
-| User — Messages — Shelter | Asociación (Atributo) | Implementada mediante IDs para permitir la comunicación directa sin crear dependencias circulares complejas en el código. |
+# Relaciones del Modelo de Datos
 
+| Relacion | Tipo | Justificacion Tecnica |
+|----------|------|-----------------------|
+| User — Adopter / Veterinarian | Herencia | Ambos son especializaciones de usuario con autenticacion comun. |
+| Shelter — Pet | Agregacion | El refugio administra mascotas, pero estas existen independientemente del refugio. |
+| Shelter — Veterinarian | Agregacion | Representa el equipo medico del refugio. |
+| Pet — MedicalHistory | Composicion | El historial clinico no existe sin la mascota. |
+| MedicalHistory — MedicalEvent | Composicion | Los eventos pertenecen exclusivamente a un historial medico. |
+| MedicalHistory — VaccinationRecord | Composicion | El carnet de vacunacion forma parte del expediente medico. |
+| VaccinationRecord — Vaccine | Asociacion (1:1) | Vincula la aplicacion con la definicion tecnica de la vacuna. |
+| Veterinarian — AdoptionFollowUp | Asociacion (1:*) | Un veterinario puede realizar multiples seguimientos. |
+| Adopter — AdoptionRequest | Asociacion (1:*) | Un adoptante puede generar multiples solicitudes. |
+| AdoptionRequest — Pet | Asociacion (*:1) | Cada solicitud corresponde a una mascota especifica. |
+| Adopter — Adoption | Asociacion (1:*) | Un adoptante puede realizar multiples adopciones a lo largo del tiempo. |
+| Pet — Adoption | Asociacion (1:*) | Una mascota puede tener multiples ciclos de adopcion. |
+| Adopter — TrialCohabitation | Asociacion (1:*) | Permite multiples procesos de prueba por usuario. |
+| Shelter — Event | Asociacion (1:*) | Un refugio puede organizar multiples eventos. |
+| Shelter — Report | Asociacion (1:*) | El refugio puede generar multiples reportes. |
+| User — Notification | Asociacion (1:*) | Un usuario puede recibir multiples notificaciones. |
+| Adopter — Review | Asociacion (1:*) | Un adoptante puede publicar multiples resenas. |
+| Pet — Review | Asociacion (1:*) | Una mascota puede tener multiples resenas. |
+| Adopter — Message — Shelter | Asociacion | Comunicacion directa implementada mediante identificadores. |
 
+---
 
 # Preguntas del Modelo de Datos
 
----
-
-## 1. Jerarquía de Usuarios
-**Pregunta:**  
-¿Un `Veterinarian` puede ser también un `Adopter`?  
-
-**Contexto / Comentario:**  
-Actualmente, el modelo los separa. Si un veterinario quiere adoptar, ¿tendría que crear una cuenta diferente?
+## 1. Jerarquia de Usuarios
+¿El modelo deberia permitir multiples roles por usuario?
+Actualmente `Adopter` y `Veterinarian` son clases separadas.
+Si un veterinario desea adoptar, ¿deberia poder asumir ambos roles?
 
 ---
 
-## 2. Gestión de Mensajes
-**Pregunta:**  
-La clase `Messages` está vinculada al `userId`.  
-
-**Contexto / Comentario:**  
-¿Los mensajes son solo entre Usuarios y el Refugio, o pueden chatear el `Adopter` y el `Veterinarian` directamente?
+## 2. Gestion de Mensajes
+¿La comunicacion esta limitada a `Adopter` y `Shelter`?
+Si en el futuro se requiere comunicacion directa entre adoptante y veterinario, el modelo deberia generalizar `Message` hacia `User`.
 
 ---
 
-## 3. Propiedad de los Reportes
-**Pregunta:**  
-La clase `Report` está conectada a `Shelter` y `Event`.  
-
-**Contexto / Comentario:**  
-¿Quién tiene permiso para generar qué reportes?  
-¿El adoptante tiene acceso a reportes médicos detallados o solo a una versión simplificada?
+## 3. Permisos y Reportes
+¿Los reportes son exclusivos del `Shelter`?
+Se debe definir el nivel de acceso para adoptantes y veterinarios.
 
 ---
 
 ## 4. Multi-refugio
-**Pregunta:**  
-El modelo sugiere que una `Pet` pertenece a un `Shelter`.  
-
-**Contexto / Comentario:**  
-¿Existe la posibilidad de que una mascota sea trasladada entre refugios?  
-(Esto afectaría la relación de composición).
+¿Puede una mascota cambiar de refugio?
+Si la respuesta es afirmativa, la relacion `Shelter — Pet` no deberia modelarse como composicion fuerte.
