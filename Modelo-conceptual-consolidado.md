@@ -4,7 +4,7 @@
 > El diagrama UML fue diseñado utilizando [Moqups](https://app.moqups.com/).
 > La herramienta permitio modelar de forma colaborativa las relaciones estructurales y los modulos funcionales del sistema.
 
-<img width="884" height="891" alt="image" src="https://github.com/user-attachments/assets/0358451b-5011-45d5-bcb5-98570b40829b" />
+<img width="849" height="870" alt="image" src="https://github.com/user-attachments/assets/ace2403f-ba14-49b7-b243-7250dbe1ac37" />
 
 # Glosario del Modelo de Datos
 ## Sistema de Adopcion de Mascotas
