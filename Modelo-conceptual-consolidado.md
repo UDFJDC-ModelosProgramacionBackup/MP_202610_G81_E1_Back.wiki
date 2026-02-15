@@ -104,6 +104,107 @@ Incluye:
 
 Permite fortalecer la transparencia y generar confianza en futuros adoptantes.
 
+# Clases Agregadas por Aplicacion del Patron Strategy
+
+---
+
+## `ReportStrategy` — <<interface>>
+Interfaz que define el comportamiento variable para la generacion de reportes.
+
+Metodo:
+- `generate(report : Report)`
+
+Permite desacoplar la logica de generacion del tipo de reporte concreto.
+
+---
+
+## `AdoptionStatisticsStrategy`
+Implementacion concreta de `ReportStrategy`.
+
+Genera reportes estadisticos relacionados con:
+- Adopciones exitosas
+- Tasa de retorno
+- Tendencias por periodo
+
+---
+
+## `MedicalEventReportStrategy`
+Implementacion concreta de `ReportStrategy`.
+
+Genera reportes enfocados en:
+- Eventos medicos registrados
+- Frecuencia de enfermedades
+- Historial clinico agregado
+
+---
+
+## `EventReportStrategy`
+Implementacion concreta de `ReportStrategy`.
+
+Genera reportes relacionados con:
+- Eventos organizados por el refugio
+- Participacion
+- Impacto en adopciones
+
+---
+
+## `AdoptionRequestStrategy` — <<interface>>
+Interfaz que define el algoritmo de evaluacion de una solicitud de adopcion.
+
+Metodo:
+- `evaluate(request : AdoptionRequest) : boolean`
+
+Permite modificar los criterios de aprobacion sin alterar la clase principal.
+
+---
+
+## `StandardEvaluationStrategy`
+Implementacion concreta de `AdoptionRequestStrategy`.
+
+Evalua la solicitud segun criterios basicos:
+- Tipo de vivienda
+- Presencia de ninos
+- Otras mascotas
+
+---
+
+## `StrictEvaluationStrategy`
+Implementacion concreta de `AdoptionRequestStrategy`.
+
+Aplica criterios mas exigentes para mascotas con necesidades especiales.
+
+---
+
+## `NotificationStrategy` — <<interface>>
+Interfaz que define el mecanismo de envio de notificaciones.
+
+Metodo:
+- `send(notification : Notification)`
+
+Permite cambiar el canal de comunicacion sin modificar la clase `Notification`.
+
+---
+
+## `EmailNotificationStrategy`
+Implementacion concreta de `NotificationStrategy`.
+
+Envio de notificaciones mediante correo electronico.
+
+---
+
+## `InAppNotificationStrategy`
+Implementacion concreta de `NotificationStrategy`.
+
+Envio de notificaciones internas dentro de la plataforma.
+
+---
+
+## `SmsNotificationStrategy`
+Implementacion concreta de `NotificationStrategy`.
+
+Envio de notificaciones mediante mensaje de texto.
+
+
 ---
 
 # 2. Modulo de Identidad y Salud Animal
