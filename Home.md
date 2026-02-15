@@ -4,13 +4,17 @@
 > Universidad Distrital Francisco Jose de Caldas
 
 ---
+## Contenido de la Wiki
 
-## Informacion del curso
+### Guias y documentacion
+- [Lanzamiento](Lanzamiento)
+- [Guia de uso de la Wiki ](Wiki)
+- [Estructura del repositorio ](Estructura)
 
-- **Asignatura:** Modelos de Programacion (020-81)
-- **Repositorio:**  
-  https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E1_Back
-
+### Entregas
+- [Diagramas UML individuales](Diagrama-UML-individuales)
+- [Diagramas UML en parejas](Diagrama-UML-en-parejas)
+- [Modelo conceptual consolidado](Modelo-conceptual-consolidado)
 ---
 
 ## Integrantes del grupo
@@ -24,16 +28,4 @@
 | Raul Andrés Diaz Losada  | 20232020058| radiazl@udistrital.edu.co |
 
 ---
-
-## Contenido de la Wiki
-
-### Guias y documentacion
-- [Lanzamiento](Lanzamiento)
-- [Guia de uso de la Wiki ](Wiki)
-- [Estructura del repositorio ](Estructura)
-
-### Entregas
-- [Diagramas UML individuales](Diagrama-UML-individuales)
-- [Diagramas UML en parejas](Diagrama-UML-en-parejas)
-- [Modelo conceptual consolidado](Modelo-conceptual-consolidado)
 
