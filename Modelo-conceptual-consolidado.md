@@ -9,6 +9,9 @@
   <img width="617" height="1005" alt="image" src="https://github.com/user-attachments/assets/2965e24f-a06a-4f4f-8344-d93709a1c238" />
 </a>
 
+<img width="1025" height="573" alt="image" src="https://github.com/user-attachments/assets/24db4fda-079b-4594-924f-6c3a0f2b0cee" />
+
+
 
 # Glosario del Modelo de Datos
 ## Sistema de Adopcion de Mascotas
