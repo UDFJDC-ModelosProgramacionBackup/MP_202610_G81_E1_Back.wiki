@@ -15,6 +15,7 @@
 - [Diagramas UML individuales](Diagrama-UML-individuales)
 - [Diagramas UML en parejas](Diagrama-UML-en-parejas)
 - [Modelo conceptual consolidado](Modelo-conceptual-consolidado)
+- [UML Strategy](UML-Strategy)
 ---
 
 ## Integrantes del grupo
