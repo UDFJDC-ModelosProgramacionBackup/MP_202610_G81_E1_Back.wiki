@@ -6,7 +6,7 @@
 
 
 <a href="https://app.moqups.com/SWdosgvuqONGumKYGBLk4fKADCa8lw0I/view/page/a8bfb0d3e" target="_blank">
-  <img width="849" height="1139" alt="image" src="https://github.com/user-attachments/assets/cfe714c9-18e8-4140-9ae0-ef9b043e2572" />
+  <img width="617" height="1005" alt="image" src="https://github.com/user-attachments/assets/2965e24f-a06a-4f4f-8344-d93709a1c238" />
 </a>
 
 
