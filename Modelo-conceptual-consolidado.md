@@ -4,7 +4,7 @@
 > El diagrama UML fue diseñado utilizando [Moqups](https://app.moqups.com/).
 > La herramienta permitio modelar de forma colaborativa las relaciones estructurales y los modulos funcionales del sistema.
 
-
+**Dar click a la imagen para dirigirse al diagrama**
 <a href="https://app.moqups.com/SWdosgvuqONGumKYGBLk4fKADCa8lw0I/view/page/a8bfb0d3e" target="_blank">
   <img width="617" height="1005" alt="image" src="https://github.com/user-attachments/assets/2965e24f-a06a-4f4f-8344-d93709a1c238" />
 </a>
