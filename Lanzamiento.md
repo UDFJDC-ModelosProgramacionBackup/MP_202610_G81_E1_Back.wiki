@@ -31,6 +31,7 @@
 ## Entidades e Implementación
 
 |Entidad | Responsable de la implementación|
+|--------|---------------------------------|
 |User | Yeremy Vega Pineda|
 |Shelter | Yeremy Vega Pineda|
 |Pet | Yeremy Vega Pineda|
