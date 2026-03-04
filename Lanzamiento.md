@@ -28,3 +28,24 @@
 
 6. Cualquier inconveniente que afecte el desarrollo del proyecto debe comunicarse oportunamente al equipo o al lider.
 
+## Entidades e Implementación
+
+|Entidad | Responsable de la implementación|
+|User | Yeremy Vega Pineda|
+|Shelter | Yeremy Vega Pineda|
+|Pet | Yeremy Vega Pineda|
+|Veteninarian | Yeremy Vega Pineda|
+|MedicalHistory | Stefany Daniela Morales Marquez|
+|MedicalEvent | Stefany Daniela Morales Marquez|
+|VaccinationRecord | Stefany Daniela Morales Marquez|
+|Vaccine | Stefany Daniela Morales Marquez|
+|Adopter | Juan Pablo Rincon Romero|
+|Adoption | Juan Pablo Rincon Romero|
+|TrialCohabitation | Juan Pablo Rincon Romero|
+|Report | Edgar Andrés Ángel Pulido|
+|AdoptionRequest | Edgar Andrés Ángel Pulido|
+|AdoptionFollowUp | Edgar Andrés Ángel Pulido|
+|Notification | Raul Andrés Diaz Losada|
+|Message | Raul Andrés Diaz Losada|
+|Review | Raul Andrés Diaz Losada|
+|SherlterEvent | Raul Andrés Diaz Losada|
