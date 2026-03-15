@@ -86,7 +86,7 @@
 |EJEMPLO: |   | Si intentas pasar a una mascota de "Disponible" a "Adoptado", el sistema verifica internamente que el cambio de estado sea válido. |  |
 |VeterinarianEntity | Create | Es obligatorio poner qué especialidad tiene el veterinario. | Yeremy Vega|
 |EJEMPLO: |   | Al registrar al Dr. Pérez, el sistema obliga a escribir si es "Cirujano" o "Médico General" para completar el perfil. |  |
-|VeterinarianEntity | Delete | No permite borrar al veterinario si tiene registros en el historial médico o de vacunas. | Yeremy|
+|VeterinarianEntity | Delete | No permite borrar al veterinario si tiene registros en el historial médico o de vacunas. | Yeremy Vega|
 |EJEMPLO |   | Si veterinario “1” tiene un encargado el historial medico de “Michi” no se le puede eliminar |  |
 |VeterinarianEntity | Create/Update | No puede existir un veterinario sin sus horarios de atención definidos. | Yeremy Vega|
 |EJEMPLO: |   | Si intentas guardar el perfil sin marcar los días disponibles, el sistema no permite finalizar el registro. |  |
