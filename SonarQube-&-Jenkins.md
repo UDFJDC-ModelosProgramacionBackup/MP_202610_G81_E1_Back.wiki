@@ -272,6 +272,119 @@ options {
 }
 ***
 
+## 16. Configuracion de reglas en SonarQube (importante)
+
+En algunos casos, SonarQube puede marcar errores o advertencias que no coinciden con los lineamientos del proyecto.
+
+Un caso comun en este proyecto es el uso de:
+
+@Autowired
+
+SonarQube lo marca como problema de "Reliability", sugiriendo usar inyeccion por constructor en lugar de inyeccion por campo.
+
+Sin embargo, en este proyecto:
+- El uso de @Autowired fue indicado por el profe
+- No se desea cambiar la implementacion
+
+Por lo tanto, se debe desactivar esa regla.
+
+---
+
+## 16.1 Por que no se puede desactivar directamente
+
+Por defecto, SonarQube usa el perfil:
+
+Sonar way
+
+Este perfil:
+- Es de solo lectura
+- No permite modificar reglas
+
+---
+
+## 16.2 Crear un perfil personalizado
+
+1. Ir a:
+   Quality Profiles
+
+2. Buscar:
+   Java
+
+3. Ubicar el perfil:
+   Sonar way
+
+4. Hacer click en los tres puntos (menu)
+
+5. Seleccionar:
+   Copy
+
+6. Asignar un nombre, por ejemplo:
+   java-custom
+
+<img width="1191" height="646" alt="image" src="https://github.com/user-attachments/assets/71a84c7f-6051-4149-a957-0d3e22fc56dc" />
+
+
+---
+
+## 16.3 Activar el nuevo perfil
+
+1. Entrar al perfil creado (java-custom)
+
+2. Click en:
+   Set as Default
+
+Esto hace que todos los proyectos Java usen este perfil.
+
+---
+
+## 17.4 Desactivar la regla de @Autowired
+
+1. Dentro del perfil, buscar:
+
+field injection
+
+o
+
+@Autowired
+
+2. Ubicar la regla relacionada con:
+
+"Field injection should be avoided"
+
+3. Click en la regla
+
+4. Seleccionar:
+   Deactivate
+
+---
+
+## 17.5 Aplicar cambios
+
+Despues de modificar el perfil, es necesario ejecutar nuevamente el analisis:
+
+```
+Build Now (en Jenkins)
+```
+
+---
+
+## 17.6 Resultado esperado
+
+- Desaparecen los errores relacionados con @Autowired
+- Mejora el rating de calidad
+- El analisis se ajusta a las reglas del proyecto
+
+---
+
+## 16.7 Nota
+
+En entornos profesionales:
+
+- Normalmente se usa inyeccion por constructor
+- Pero SonarQube siempre debe adaptarse al contexto del proyecto
+
+No al reves
+Tambien no abusar de esto, no podemos simplemente esconder bajo el tapete los el codigo sucio que tengamos en el proyecto, la idea de esta herramienta es cumplir buenas practicas.
 ---
 
 ## 16. Conclusion
