@@ -384,10 +384,10 @@ En entornos profesionales:
 - Pero SonarQube siempre debe adaptarse al contexto del proyecto
 
 No al reves
-Tambien no abusar de esto, no podemos simplemente esconder bajo el tapete los el codigo sucio que tengamos en el proyecto, la idea de esta herramienta es cumplir buenas practicas.
+Tambien no abusar de esto, no podemos simplemente esconder bajo el tapete el codigo sucio que tengamos en el proyecto, la idea de esta herramienta es cumplir buenas practicas.
 ---
 
-## 16. Conclusion
+## 17. Conclusion
 
 Con esta configuracion se obtiene:
 
