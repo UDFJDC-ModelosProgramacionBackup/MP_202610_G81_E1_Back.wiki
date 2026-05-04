@@ -383,8 +383,8 @@ En entornos profesionales:
 - Normalmente se usa inyeccion por constructor
 - Pero SonarQube siempre debe adaptarse al contexto del proyecto
 
-No al reves
-Tambien no abusar de esto, no podemos simplemente esconder bajo el tapete el codigo sucio que tengamos en el proyecto, la idea de esta herramienta es cumplir buenas practicas.
+No al revez.
+Tambien no abusar de esto >:(, no podemos simplemente esconder bajo el tapete el codigo sucio que tengamos en el proyecto, la idea de esta herramienta es cumplir buenas practicas.
 ---
 
 ## 17. Conclusion
